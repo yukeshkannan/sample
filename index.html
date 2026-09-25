@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-container-low": "#f3f4f6",
+          "surface-variant": "#e1e2e4",
+          "on-tertiary-fixed-variant": "#900723",
+          "on-primary-fixed-variant": "#44474d",
+          "tertiary-fixed-dim": "#ffb3b3",
+          "surface-container-high": "#e7e8ea",
+          "inverse-on-surface": "#f0f1f3",
+          "primary-fixed": "#e1e2e9",
+          "tertiary": "#000000",
+          "outline-variant": "#c6c6cb",
+          "surface-tint": "#5c5e64",
+          "surface": "#f8f9fb",
+          "tertiary-container": "#40000a",
+          "secondary-container": "#fee2e2",
+          "surface-container-highest": "#e1e2e4",
+          "on-tertiary-container": "#e64e5a",
+          "on-background": "#191c1e",
+          "background": "#f8f9fb",
+          "on-tertiary-fixed": "#40000a",
+          "error-container": "#ffdad6",
+          "tertiary-fixed": "#ffdad9",
+          "primary": "#000000",
+          "secondary": "#991b1b",
+          "secondary-fixed": "#ffdada",
+          "on-tertiary": "#ffffff",
+          "on-primary-container": "#81848a",
+          "surface-container": "#edeef0",
+          "on-error-container": "#93000a",
+          "inverse-primary": "#c4c6cd",
+          "error": "#ba1a1a",
+          "outline": "#76777b",
+          "on-secondary-fixed-variant": "#8e0f28",
+          "secondary-fixed-dim": "#ffb3b5",
+          "surface-bright": "#f8f9fb",
+          "on-surface": "#191c1e",
+          "primary-fixed-dim": "#c4c6cd",
+          "primary-container": "#191c21",
+          "on-secondary-container": "#7f1d1d",
+          "on-error": "#ffffff",
+          "on-secondary-fixed": "#40000b",
+          "surface-dim": "#d9dadc",
+          "on-primary": "#ffffff",
+          "surface-container-lowest": "#ffffff",
+          "inverse-surface": "#2e3132",
+          "on-primary-fixed": "#191c21",
+          "on-surface-variant": "#45474b",
+          "on-secondary": "#ffffff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "gutter": "1.5rem",
+          "space-lg": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-xl": "2.5rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "margin": "2rem"
+        },
+        "fontFamily": {
+          "headline-sm": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "label-md": ["Roboto"],
+          "headline-md": ["Inter"],
+          "body-lg": ["Inter"],
+          "label-lg": ["Roboto"],
+          "label-sm": ["Roboto"],
+          "body-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "body-md": ["Inter"]
+        }
+      }
+    }
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="WST Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VktqHfxn9td39oUy9L5PeIAaETIk1o7ZXmvoDh1hL25ohNEC_Q8sQwBbcYRg6rXfNLfjRRlAJwwEiHydNWQTHbid2BeMqapkgFLRmPkAMSZlB9L0HQjs_mvvwloFxLZN7bdjNM23Z_WBYAxcpcHOsG0Xwykh-mNpjqUPXbqkZXwWYEPto3YlmIcI2593ALYtuBdqRi_iB8CndJmGrMyJLRHc8kjpGlUlhq_Jc4K-UMgYPB2SDgFxp1LsIg"/><span class="font-headline-md text-on-surface tracking-tight">WST Industrial</span></div><nav class="hidden lg:flex items-center gap-space-lg"><a aria-current="page" class="transition-colors bg-primary-container text-on-primary-container font-bold rounded px-3 py-1.5" data-path="home" href="#">Home</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="about" href="#">About</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Services</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="clients" href="#">Clients</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="gallery" href="#">Gallery</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm bg-secondary text-on-secondary font-label-lg rounded hover:bg-red-800 transition-colors" data-path="get-a-quote" href="#contact">Get a Quote</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full bg-surface text-on-surface">
+<!-- 1. Hero Section with Carousel -->
+<section class="relative w-full h-[921px] min-h-[600px] flex items-center justify-center overflow-hidden -mt-20 pt-20">
+<!-- Carousel Slide 0: Machining -->
+<div class="absolute inset-0 bg-cover bg-center brightness-50 transition-opacity duration-1000 hero-slide opacity-100" id="hero-slide-0" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAdV4KB-vT0KuAPrCv5AMiuomq85XH0GCXtslKVAGrRLRdSIIkGCf_tO5HU-pOr01FIlwZLDXlNPSd-C33sNu8vUSeV6gMFxGprnBt3DJJ7a6Y3L0y9wwudpT_5NTev84VwFnRNnqqPKdYeLzE7PzAnjQ8Bf6prhoQ2zOIGa2YM4hDDw3Rk8ogdYSg5nPJlQEMubcFnd31hJTsUpDtKiRi6BlDz1vR7gMcsV-PMrDK_5rGwukCCUjw1FQ')"></div>
+<!-- Carousel Slide 1: Advanced Metal Coating -->
+<div class="absolute inset-0 bg-cover bg-center brightness-50 transition-opacity duration-1000 hero-slide opacity-0" id="hero-slide-1" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCD2BCX37HFpifgVxs-j9tRxmX3fYS5ylKag728Vl2LnttMGJ6G7FgLdk2Zji5W-3Bx8_ixuW2AcWTGBWSKv0QTnEXVYDPKM9dU85064Gc1ysBPG-_7YAjNYd8xu9fevjB-DyEsPYDjLIa3ewOPEGukWDVZ4pYtw4ii5Rv1j1Iiqjbb7KiFBZSy3pCBlH2th7kvXAXqYWNJWH8IN7t4YYYCBLlwJJuW1fPa38Y_YaQnT2NdLJ-wiYEZXw')"></div>
+<!-- Carousel Slide 2: Repair & Maintenance -->
+<div class="absolute inset-0 bg-cover bg-center brightness-50 transition-opacity duration-1000 hero-slide opacity-0" id="hero-slide-2" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD4N-6KAzFAXL5DGDD3m37if2j-ymVOVI7NrmQnEdHLFkmxq645AtGYTEd5EagFPWmgwo4qerF1im9P0k68QFga35rzfOa9aY7k3GoTxYnFxqa-4uqUXkEfjkUes3-QN1zAlIGek9VKwJ3j9uyzIJ4oapUbFQHupqNTAtMtrdlS-U-sGttZSJliI4qO1AoA5fTEAVCQF2_MS9-VRF6UaFcPfSFGq8wgSfkTq0Fs9zQYnaFpHY3Ggvt7PQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-black/50 to-black/80"></div>
+<div class="relative max-w-7xl mx-auto px-gutter w-full flex flex-col items-center text-center z-10">
+<div class="inline-flex items-center gap-space-sm px-space-md py-space-xs bg-secondary/20 backdrop-blur-md rounded-full mb-space-md border border-secondary/30">
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+<span class="font-label-md text-white uppercase tracking-widest">Udyam Registered Micro Enterprise • Est. 2021</span>
+</div>
+<h1 class="font-extrabold text-5xl md:text-6xl text-white tracking-tight max-w-4xl mb-space-md leading-tight">
+        Engineering Excellence in <span class="text-red-500 transition-all duration-500" id="rotating-headline">Precision Machining</span>
+</h1>
+<p class="font-body-lg text-surface-variant max-w-2xl mb-space-xl">
+        Wear Solution Technologies delivers elite industrial machining, advanced metal treatment, specialized coatings, and comprehensive repair solutions from Ambattur, Chennai.
+      </p>
+<div class="flex flex-col sm:flex-row items-center gap-space-md w-full justify-center">
+<a class="w-full sm:w-auto px-space-xl py-space-md bg-secondary text-on-secondary font-label-lg rounded hover:bg-red-800 transition-all shadow-lg flex items-center justify-center gap-space-sm" href="#contact">
+<span>Get a Quote</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="w-full sm:w-auto px-space-xl py-space-md bg-surface/10 backdrop-blur-md text-white font-label-lg rounded hover:bg-surface/25 transition-all border border-white/20 flex items-center justify-center gap-space-sm" href="tel:9362952288">
+<span class="material-symbols-outlined text-sm">call</span>
+<span>Call Now: 93629 52288</span>
+</a>
+</div>
+<!-- Carousel Indicators -->
+<div class="flex items-center gap-space-sm mt-space-xl">
+<button aria-label="Slide 1" class="w-8 h-2 rounded-full bg-secondary transition-all" id="hero-dot-0" onclick="switchHero(0)"></button>
+<button aria-label="Slide 2" class="w-2 h-2 rounded-full bg-white/45 hover:bg-white transition-all" id="hero-dot-1" onclick="switchHero(1)"></button>
+<button aria-label="Slide 3" class="w-2 h-2 rounded-full bg-white/45 hover:bg-white transition-all" id="hero-dot-2" onclick="switchHero(2)"></button>
+</div>
+</div>
+</section>
+<!-- 2. About Us -->
+<section class="py-space-xl max-w-7xl mx-auto px-gutter w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs text-secondary font-label-md uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">precision_manufacturing</span>
+<span>About Wear Solution Technologies</span>
+</div>
+<h2 class="font-bold text-4xl text-on-surface tracking-tight">Pioneering Industrial Reliability from Ambattur, Chennai</h2>
+<p class="font-body-lg text-on-surface-variant">
+          Established in 2021 in Ambattur, Chennai, Wear Solution Technologies is a dynamic partnership delivering robust mechanical engineering solutions with zero compromise on precision.
+        </p>
+<!-- Stats Row -->
+<div class="grid grid-cols-3 gap-space-md mt-space-md p-space-lg bg-surface-container-low rounded-xl shadow-sm border border-outline-variant/20">
+<div class="flex flex-col">
+<span class="font-bold text-3xl text-secondary">2021</span>
+<span class="font-body-sm text-on-surface-variant">Established</span>
+</div>
+<div class="flex flex-col border-x border-outline-variant/30 px-space-md">
+<span class="font-bold text-3xl text-on-surface">Udyam</span>
+<span class="font-body-sm text-on-surface-variant">Micro Enterprise</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-3xl text-on-surface">Ambattur</span>
+<span class="font-body-sm text-on-surface-variant">Chennai Hub</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30">
+<div class="w-full h-[420px] bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD4N-6KAzFAXL5DGDD3m37if2j-ymVOVI7NrmQnEdHLFkmxq645AtGYTEd5EagFPWmgwo4qerF1im9P0k68QFga35rzfOa9aY7k3GoTxYnFxqa-4uqUXkEfjkUes3-QN1zAlIGek9VKwJ3j9uyzIJ4oapUbFQHupqNTAtMtrdlS-U-sGttZSJliI4qO1AoA5fTEAVCQF2_MS9-VRF6UaFcPfSFGq8wgSfkTq0Fs9zQYnaFpHY3Ggvt7PQ')"></div>
+<div class="absolute bottom-4 left-4 right-4 bg-surface/95 backdrop-blur-md p-space-md rounded-xl flex items-center justify-between shadow-lg border border-outline-variant/20">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Certified Quality Standards</h4>
+<p class="font-body-sm text-on-surface-variant">Strict Blueprint Compliance</p>
+</div>
+</div>
+<span class="font-label-lg text-secondary font-bold">ISO Aligned</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Services -->
+<section class="py-space-xl bg-surface-container-low w-full border-y border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col items-center text-center mb-space-xl">
+<span class="font-label-md text-secondary uppercase tracking-widest mb-space-xs font-bold">Our Core Expertise</span>
+<h2 class="font-bold text-4xl text-on-surface">Comprehensive Industrial Solutions</h2>
+<p class="font-body-lg text-on-surface-variant max-w-xl mt-space-sm">From heavy metal fabrication to fine micro-machining and protective coatings.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Service 1 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group border border-outline-variant/20">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-md group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">settings_suggest</span>
+</div>
+<h3 class="font-bold text-xl text-on-surface mb-space-sm">Machining</h3>
+<p class="font-body-md text-on-surface-variant">High-precision CNC turning, milling, and boring operations delivering tight tolerances.</p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-secondary font-label-lg">
+<span class="font-semibold">Explore Service</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group border border-outline-variant/20">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-md group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">science</span>
+</div>
+<h3 class="font-bold text-xl text-on-surface mb-space-sm">Metal Treatment</h3>
+<p class="font-body-md text-on-surface-variant">Advanced thermal and chemical treatments including heat treatment and stress-relieving.</p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-secondary font-label-lg">
+<span class="font-semibold">Explore Service</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group border border-outline-variant/20">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-md group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">format_paint</span>
+</div>
+<h3 class="font-bold text-xl text-on-surface mb-space-sm">Coating</h3>
+<p class="font-body-md text-on-surface-variant">Specialized anti-corrosion, wear-resistant, and thermal barrier coatings designed for longevity.</p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-secondary font-label-lg">
+<span class="font-semibold">Explore Service</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group border border-outline-variant/20">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-md group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">factory</span>
+</div>
+<h3 class="font-bold text-xl text-on-surface mb-space-sm">Manufacturing</h3>
+<p class="font-body-md text-on-surface-variant">Expert production of fabricated metal products and structural assemblies tailored to specs.</p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-secondary font-label-lg">
+<span class="font-semibold">Explore Service</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group md:col-span-2 lg:col-span-2 border border-outline-variant/20">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-md group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">handyman</span>
+</div>
+<h3 class="font-bold text-xl text-on-surface mb-space-sm">Repair &amp; Maintenance</h3>
+<p class="font-body-md text-on-surface-variant">Comprehensive refurbishment, welding repair, re-machining of worn industrial parts, and scheduled plant maintenance services.</p>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-secondary font-label-lg">
+<span class="font-semibold">Explore Service</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Our Clients (Logo Marquee) -->
+<section class="py-space-xl overflow-hidden w-full bg-surface">
+<div class="max-w-7xl mx-auto px-gutter mb-space-lg text-center">
+<span class="font-label-md text-secondary uppercase tracking-widest font-bold">Trusted By Our Clients</span>
+<h2 class="font-bold text-3xl text-on-surface mt-space-xs">Serving Industries Across Tamil Nadu</h2>
+</div>
+<div class="relative w-full overflow-hidden flex items-center py-space-md">
+<div class="flex gap-space-xl animate-marquee whitespace-nowrap items-center min-w-full justify-around px-gutter">
+<div class="flex items-center gap-space-sm grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100 cursor-pointer p-space-md bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-3xl text-secondary">build</span>
+<span class="font-bold text-on-surface">Apex Auto Components</span>
+</div>
+<div class="flex items-center gap-space-sm grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100 cursor-pointer p-space-md bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-3xl text-secondary">bolt</span>
+<span class="font-bold text-on-surface">Vanguard Heavy Eng.</span>
+</div>
+<div class="flex items-center gap-space-sm grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100 cursor-pointer p-space-md bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-3xl text-secondary">precision_manufacturing</span>
+<span class="font-bold text-on-surface">Titanium Tooling Corp</span>
+</div>
+<div class="flex items-center gap-space-sm grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100 cursor-pointer p-space-md bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-3xl text-secondary">settings_input_component</span>
+<span class="font-bold text-on-surface">Chennai Machine Works</span>
+</div>
+<div class="flex items-center gap-space-sm grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100 cursor-pointer p-space-md bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-3xl text-secondary">engineering</span>
+<span class="font-bold text-on-surface">Southern Gears &amp; Spares</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Why Choose Us -->
+<section class="py-space-xl bg-surface-container-low w-full border-y border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+<div>
+<span class="font-label-md text-secondary uppercase tracking-widest mb-space-xs font-bold">The WST Advantage</span>
+<h2 class="font-bold text-4xl text-on-surface">Why Industrial Leaders Choose Us</h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-md mt-space-sm md:mt-0">Combining technical craftsmanship with strict adherence to delivery timelines.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex items-start gap-space-md border border-outline-variant/20">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface mb-space-xs">Quality Workmanship</h3>
+<p class="font-body-sm text-on-surface-variant">Meticulous attention to detail and rigorous inspection protocols.</p>
+</div>
+</div>
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex items-start gap-space-md border border-outline-variant/20">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface mb-space-xs">On-Time Delivery</h3>
+<p class="font-body-sm text-on-surface-variant">Streamlined workshop workflows ensuring absolute deadline compliance.</p>
+</div>
+</div>
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex items-start gap-space-md border border-outline-variant/20">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">design_services</span>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface mb-space-xs">Custom Solutions</h3>
+<p class="font-body-sm text-on-surface-variant">Fabrication and machining precisely built to client drawings.</p>
+</div>
+</div>
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex items-start gap-space-md border border-outline-variant/20">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface mb-space-xs">Affordable Pricing</h3>
+<p class="font-body-sm text-on-surface-variant">Competitive, transparent pricing structures for maximum ROI.</p>
+</div>
+</div>
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex items-start gap-space-md md:col-span-2 lg:col-span-2 border border-outline-variant/20">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface mb-space-xs">Experienced Team</h3>
+<p class="font-body-sm text-on-surface-variant">Skilled engineers and technicians with decades of collective expertise in metal treatment and precision machining.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Gallery - Asymmetric Bento Grid Workshop Showcase -->
+<section class="py-space-xl max-w-7xl mx-auto px-gutter w-full">
+<div class="flex flex-col items-center text-center mb-space-xl">
+<span class="font-label-md text-secondary uppercase tracking-widest mb-space-xs font-bold">Workshop Showcase</span>
+<h2 class="font-bold text-4xl text-on-surface">Precision in Action</h2>
+<p class="font-body-md text-on-surface-variant max-w-xl mt-space-sm">State-of-the-art machinery, rigorous fabrication, and finished components.</p>
+</div>
+<!-- Asymmetric Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Large Featured (Span 2 col, 2 row) -->
+<div class="relative rounded-2xl overflow-hidden group cursor-pointer shadow-md md:col-span-2 lg:col-span-2 lg:row-span-2 h-[420px] lg:h-auto min-h-[380px]" onclick="openLightbox(0)">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCR5Er7qcDOy8wmavDirUd5ZZDyxUhN44FMNBCzIojeGn-SZgAIAiUV4cbNznP_vs2qpjNMsRr7gM77qJLXMuO8Nz7b7QlKXaWHzAYvvFOBrBMmhhxLXDpVHx4A2_frizZJKBRgHgmYQOobuamkqK0DP6zkbIc3bSDj6iuqeP3xDweu3a57XYlkyjlocq-uG0XflbNOrrmGF0tsrvBkdul7D52BYU_lZbJgRarBATaYzWsAh2yj1-TDwA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-space-lg">
+<span class="text-xs uppercase tracking-widest text-red-400 font-bold mb-1">CNC Operations</span>
+<span class="font-bold text-2xl text-white">CNC Gear Machining &amp; Milling</span>
+</div>
+</div>
+<!-- Card 2 (Span 2 col) -->
+<div class="relative rounded-2xl overflow-hidden group cursor-pointer shadow-md md:col-span-2 lg:col-span-2 h-[200px]" onclick="openLightbox(1)">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjSDZGu5w739HSwn1hSYjrwNt6J8Q1HujBDuRmQmDvXmECBKQShYSeikITaJf32Lto_1_zV2nYL2LxbpAq5gqhE3-OmcmdYAtC0WsCA6vNSMF7B88RwNEMbD1tGe7ljUcN50pe2P28Wn8vT40C3hZggNKzUHeN0hMoq5hdKcd6maJuUYlFQ-TLstaBxfg6RM1p_7dx9xZZiNFKv9IBb9wFBxxeB0ZiZ73vHEw5RkqWcrXi9p-N_jD4Dg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-space-md">
+<span class="text-xs uppercase tracking-widest text-red-400 font-bold mb-1">Heat Treatment</span>
+<span class="font-bold text-lg text-white">Advanced Metal Treatment</span>
+</div>
+</div>
+<!-- Card 3 (Span 2 col) -->
+<div class="relative rounded-2xl overflow-hidden group cursor-pointer shadow-md md:col-span-2 lg:col-span-2 h-[200px]" onclick="openLightbox(2)">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCD2BCX37HFpifgVxs-j9tRxmX3fYS5ylKag728Vl2LnttMGJ6G7FgLdk2Zji5W-3Bx8_ixuW2AcWTGBWSKv0QTnEXVYDPKM9dU85064Gc1ysBPG-_7YAjNYd8xu9fevjB-DyEsPYDjLIa3ewOPEGukWDVZ4pYtw4ii5Rv1j1Iiqjbb7KiFBZSy3pCBlH2th7kvXAXqYWNJWH8IN7t4YYYCBLlwJJuW1fPa38Y_YaQnT2NdLJ-wiYEZXw')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-space-md">
+<span class="text-xs uppercase tracking-widest text-red-400 font-bold mb-1">Protection</span>
+<span class="font-bold text-lg text-white">Specialized Coating Line</span>
+</div>
+</div>
+<!-- Card 4 (Span 1 col) -->
+<div class="relative rounded-2xl overflow-hidden group cursor-pointer shadow-md md:col-span-2 lg:col-span-1 h-[210px]" onclick="openLightbox(3)">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuApwI90wSF51_QJcqn59dm2DoUgwnt471oIyhu8J357KD839DPsGFK-JlMj81y65_EWzOuy2182loKN32ss4ig_YtXq-ToVYc0nly-h9PVkTdbGQDR4UlUSPPNsUmeHDNRDt4EEUt47IGEjqzEy51fjnWRzD8PB_cEwzFWqEV4Vn0iGyj83eey46XAAHHy0xxKbLFh5DuVDKhb2abTl24kYGPbG-d6xi8ktCWQSUWJ26t6yD__V0U59bA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-space-md">
+<span class="text-xs uppercase tracking-widest text-red-400 font-bold mb-1">Welding</span>
+<span class="font-bold text-sm text-white">Fabrication</span>
+</div>
+</div>
+<!-- Card 5 (Span 1 col) -->
+<div class="relative rounded-2xl overflow-hidden group cursor-pointer shadow-md md:col-span-2 lg:col-span-1 h-[210px]" onclick="openLightbox(4)">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuABjWDvJ_u0sS0sogCwuxw1-F3WmRXRqUJi_Vv5kqbFoO8Jv8nyngPHknqp200AsD4ks2uf7AVSRhYlSBjctrBCrlip0WZQ2x5SON6KCAcdsb30n6ekB36HA0f597E-06pSkhswV0Qs-UhoJqTGYusuWb_tUP1I4aIPJQopCSyTkKG6WYpmoBCr3sh1dg8fwCxAiPUuwjWIE1OSeDbrb7EoVwmUdWRNTHj4NJjcPdmUSA0kskaWkm95Wg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-space-md">
+<span class="text-xs uppercase tracking-widest text-red-400 font-bold mb-1">Lab Testing</span>
+<span class="font-bold text-sm text-white">Inspection</span>
+</div>
+</div>
+<!-- Card 6 (Span 2 col) -->
+<div class="relative rounded-2xl overflow-hidden group cursor-pointer shadow-md md:col-span-4 lg:col-span-2 h-[210px]" onclick="openLightbox(5)">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAm6qGuwckVXoArw0vSzlbCK9Tcb3IViy364HravAiGvrLqDQHdX0k-xNgFYpU6dPs0bKAkOdhqrPhbH27LLpNGRsrZEqOjSztAzPS-S695Z2u2_auwU0lKZiSG0Kna2cz3GjjPq9zAB1WVrlZUPSZj_8t8fV5WsR9tdOClt9yweS08iGoHLKG9f6d38tDSBw6FEuNm9-yxCNVcR2aHpUaOTXgToRUixRon5BWtajRZexVBgEQHSxYuwg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-space-md">
+<span class="text-xs uppercase tracking-widest text-red-400 font-bold mb-1">Inventory</span>
+<span class="font-bold text-lg text-white">Finished Industrial Spares</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Contact & WhatsApp -->
+<section class="py-space-xl bg-surface-container-low w-full border-t border-outline-variant/20" id="contact">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col items-center text-center mb-space-xl">
+<span class="font-label-md text-secondary uppercase tracking-widest mb-space-xs font-bold">Get In Touch</span>
+<h2 class="font-bold text-4xl text-on-surface">Connect With Our Engineering Team</h2>
+<p class="font-body-md text-on-surface-variant max-w-xl mt-space-sm">Send us your blueprints or specifications for a prompt, detailed quotation.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Contact Details -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg bg-surface p-space-xl rounded-xl shadow-sm border border-outline-variant/20">
+<div>
+<h3 class="font-bold text-2xl text-on-surface mb-space-xs">Wear Solution Technologies</h3>
+<p class="font-body-sm text-on-surface-variant">Udyam Registered Partnership Firm established in 2021.</p>
+</div>
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-sm text-on-surface">Address</h4>
+<p class="font-body-sm text-on-surface-variant">No.561, M.T.H Road, Near Telephone Exchange, Ambattur, Chennai - 600 098</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">phone</span>
+</div>
+<div>
+<h4 class="font-bold text-sm text-on-surface">Mobile</h4>
+<p class="font-body-sm text-on-surface-variant">93629 52288</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h4 class="font-bold text-sm text-on-surface">Email</h4>
+<p class="font-body-sm text-on-surface-variant">wearsolutiontech@gmail.com</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div>
+<h4 class="font-bold text-sm text-on-surface">GSTIN</h4>
+<p class="font-body-sm text-on-surface-variant">33AADFW7901R1ZN</p>
+</div>
+</div>
+</div>
+<!-- Embedded Map Placeholder -->
+<div class="w-full h-48 rounded-lg overflow-hidden mt-space-md border border-outline-variant/30">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbIK3BI9RkQZVCaliwBzbjgjh2sphm5TgfpBfQmBNBUCyugfMfmBR2Ja9NdAF_Tt1le58guQxUXRzgvIWoKpKP5nfYXdXUHJ1e4pHvm5cNFTFwxexFMxrVr7kbqs3a1WxDLHKLZ1UEVS5u0p_mLVDyphAe5QrOXyQUXfRhaO2flvSPiI2_QbGVOY6e_vZE_wjVRa05cbcvhnkxmk6M5ZcJa1REtj25Qq4eizyAlgTXZ6f1t2LsXJpJIg')"></div>
+</div>
+</div>
+<!-- Enquiry Form -->
+<div class="lg:col-span-7 bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between border border-outline-variant/20">
+<form class="flex flex-col gap-space-md" onsubmit="event.preventDefault(); alert('Thank you for your enquiry. Our team will contact you shortly.');">
+<h3 class="font-bold text-2xl text-on-surface mb-space-xs">Request a Quote</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-bold text-sm text-on-surface">Your Name *</label>
+<input class="px-space-md py-space-md bg-surface-container-low rounded border border-outline-variant focus:outline-none focus:border-secondary font-body-md text-on-surface" placeholder="Enter full name" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-bold text-sm text-on-surface">Mobile Number *</label>
+<input class="px-space-md py-space-md bg-surface-container-low rounded border border-outline-variant focus:outline-none focus:border-secondary font-body-md text-on-surface" placeholder="Enter mobile number" required="" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-bold text-sm text-on-surface">Email Address *</label>
+<input class="px-space-md py-space-md bg-surface-container-low rounded border border-outline-variant focus:outline-none focus:border-secondary font-body-md text-on-surface" placeholder="Enter email address" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-bold text-sm text-on-surface">Requirement Details / Message *</label>
+<textarea class="px-space-md py-space-md bg-surface-container-low rounded border border-outline-variant focus:outline-none focus:border-secondary font-body-md text-on-surface resize-none" placeholder="Describe your machining, coating, or repair requirement..." required="" rows="4"></textarea>
+</div>
+<button class="mt-space-md px-space-xl py-space-md bg-secondary text-on-secondary font-label-lg rounded hover:bg-red-800 transition-colors flex items-center justify-center gap-space-sm font-bold" type="submit">
+<span>Submit Enquiry</span>
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating WhatsApp Button -->
+<a aria-label="WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" href="https://wa.me/919362952288?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20Wear%20Solution%20Technologies%20services." target="_blank">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</a>
+<!-- Simple Lightbox Modal -->
+<div class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-gutter" id="lightbox">
+<button aria-label="Close" class="absolute top-6 right-6 text-white text-3xl p-space-sm hover:text-secondary transition-colors" onclick="closeLightbox()">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<div class="max-w-4xl w-full flex flex-col items-center">
+<div class="w-full h-[614px] bg-contain bg-no-repeat bg-center rounded-xl mb-space-md" id="lightbox-img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBC6emFMiLaVkQRAd6-_D83mVlVVuRixjJLSSf2HB9lgBnYZgbrsPvoV2w2Q5ZHTcYHvdkaOxBmD8eguwS2S4oXkH6NZuAdQjM2RFGyMqjbqJtux3r51YJDxeP8lnDlK2HI-EsE3rGXSTX5zEvcOv_KwcKeHA0J2e6raQ1ejzeXwkw1fvZkL2us0xHWMRcpcGKEoG2JqXUwQeGBRJDlFMpZDhTs_B17PzVAT3knO3T0v8AarBcfpWuT2w')"></div>
+<p class="font-bold text-xl text-white text-center" id="lightbox-caption">Industrial Precision Workshop</p>
+</div>
+</div>
+<script>
+    // Hero Rotating Headlines & Slide Carousel
+    const slidesData = [
+      { headline: 'Precision Machining' },
+      { headline: 'Advanced Metal Coating' },
+      { headline: 'Repair & Maintenance' }
+    ];
+    let currentHeroIndex = 0;
+    const headlineEl = document.getElementById('rotating-headline');
+
+    function switchHero(index) {
+      currentHeroIndex = index;
+      
+      // Update background slides opacity
+      for (let i = 0; i < 3; i++) {
+        const slide = document.getElementById(`hero-slide-${i}`);
+        const dot = document.getElementById(`hero-dot-${i}`);
+        if (i === currentHeroIndex) {
+          slide.classList.remove('opacity-0');
+          slide.classList.add('opacity-100');
+          dot.className = "w-8 h-2 rounded-full bg-secondary transition-all";
+        } else {
+          slide.classList.remove('opacity-100');
+          slide.classList.add('opacity-0');
+          dot.className = "w-2 h-2 rounded-full bg-white/45 hover:bg-white transition-all";
+        }
+      }
+
+      headlineEl.style.opacity = 0;
+      setTimeout(() => {
+        headlineEl.textContent = slidesData[currentHeroIndex].headline;
+        headlineEl.style.opacity = 1;
+      }, 200);
+    }
+
+    setInterval(() => {
+      currentHeroIndex = (currentHeroIndex + 1) % slidesData.length;
+      switchHero(currentHeroIndex);
+    }, 4500);
+
+    // Lightbox Logic
+    const captions = [
+      "CNC Gear Machining & Milling Operations",
+      "Advanced Metal Treatment & Heat Treating",
+      "Specialized Coating Line",
+      "Fabrication & TIG Welding",
+      "Quality Inspection & CMM Laboratory",
+      "Finished Industrial Spares & Shafts"
+    ];
+
+    const imagesUrl = [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCR5Er7qcDOy8wmavDirUd5ZZDyxUhN44FMNBCzIojeGn-SZgAIAiUV4cbNznP_vs2qpjNMsRr7gM77qJLXMuO8Nz7b7QlKXaWHzAYvvFOBrBMmhhxLXDpVHx4A2_frizZJKBRgHgmYQOobuamkqK0DP6zkbIc3bSDj6iuqeP3xDweu3a57XYlkyjlocq-uG0XflbNOrrmGF0tsrvBkdul7D52BYU_lZbJgRarBATaYzWsAh2yj1-TDwA",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCjSDZGu5w739HSwn1hSYjrwNt6J8Q1HujBDuRmQmDvXmECBKQShYSeikITaJf32Lto_1_zV2nYL2LxbpAq5gqhE3-OmcmdYAtC0WsCA6vNSMF7B88RwNEMbD1tGe7ljUcN50pe2P28Wn8vT40C3hZggNKzUHeN0hMoq5hdKcd6maJuUYlFQ-TLstaBxfg6RM1p_7dx9xZZiNFKv9IBb9wFBxxeB0ZiZ73vHEw5RkqWcrXi9p-N_jD4Dg",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCD2BCX37HFpifgVxs-j9tRxmX3fYS5ylKag728Vl2LnttMGJ6G7FgLdk2Zji5W-3Bx8_ixuW2AcWTGBWSKv0QTnEXVYDPKM9dU85064Gc1ysBPG-_7YAjNYd8xu9fevjB-DyEsPYDjLIa3ewOPEGukWDVZ4pYtw4ii5Rv1j1Iiqjbb7KiFBZSy3pCBlH2th7kvXAXqYWNJWH8IN7t4YYYCBLlwJJuW1fPa38Y_YaQnT2NdLJ-wiYEZXw",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuApwI90wSF51_QJcqn59dm2DoUgwnt471oIyhu8J357KD839DPsGFK-JlMj81y65_EWzOuy2182loKN32ss4ig_YtXq-ToVYc0nly-h9PVkTdbGQDR4UlUSPPNsUmeHDNRDt4EEUt47IGEjqzEy51fjnWRzD8PB_cEwzFWqEV4Vn0iGyj83eey46XAAHHy0xxKbLFh5DuVDKhb2abTl24kYGPbG-d6xi8ktCWQSUWJ26t6yD__V0U59bA",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuABjWDvJ_u0sS0sogCwuxw1-F3WmRXRqUJi_Vv5kqbFoO8Jv8nyngPHknqp200AsD4ks2uf7AVSRhYlSBjctrBCrlip0WZQ2x5SON6KCAcdsb30n6ekB36HA0f597E-06pSkhswV0Qs-UhoJqTGYusuWb_tUP1I4aIPJQopCSyTkKG6WYpmoBCr3sh1dg8fwCxAiPUuwjWIE1OSeDbrb7EoVwmUdWRNTHj4NJjcPdmUSA0kskaWkm95Wg",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuAm6qGuwckVXoArw0vSzlbCK9Tcb3IViy364HravAiGvrLqDQHdX0k-xNgFYpU6dPs0bKAkOdhqrPhbH27LLpNGRsrZEqOjSztAzPS-S695Z2u2_auwU0lKZiSG0Kna2cz3GjjPq9zAB1WVrlZUPSZj_8t8fV5WsR9tdOClt9yweS08iGoHLKG9f6d38tDSBw6FEuNm9-yxCNVcR2aHpUaOTXgToRUixRon5BWtajRZexVBgEQHSxYuwg"
+    ];
+
+    function openLightbox(index) {
+      const lb = document.getElementById('lightbox');
+      const cap = document.getElementById('lightbox-caption');
+      const img = document.getElementById('lightbox-img');
+      cap.textContent = captions[index];
+      img.style.backgroundImage = `url('${imagesUrl[index]}')`;
+      lb.style.display = 'flex';
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById('lightbox');
+      lb.style.display = 'none';
+    }
+  </script>
+<style>
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: 200%;
+      animation: marquee 25s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+  </style>
+</div></main>
+<footer class="w-full bg-surface-container-low py-space-xl border-t border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-space-lg mb-space-xl">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<img alt="WST Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIOpZecHgjutYKyWe_17xUUge1r6UXDgqybLy3G4YLWwepI-c3UOlfVFMsjX6P7BrIrE8CMu7nDQJU2hPmlBbdtO52B1onbRkg3PEFAX7QIbeeF4XWjRbGCVMwumWJvN_0tvork3Bp1L4XHx63F8lJRRFt6es8By553SlFSLfwDw6H-cbEEm6XHQReKCF4woOg5_7ioEroKe2gqFhbyfbT7yN7wmD-0h_QuG4M3KZUi0bfL0BvErnuzg"/>
+<span class="font-bold text-lg text-on-surface">WST Industrial</span>
+</div>
+<p class="font-body-sm text-on-surface-variant">Precision manufacturing, heavy engineering, and advanced industrial solutions from Ambattur, Chennai.</p>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-bold text-sm text-on-surface mb-space-xs">Navigation</span>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Home</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">About Us</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Services</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Clients</a>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-bold text-sm text-on-surface mb-space-xs">Solutions</span>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Machining</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Assembly</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Quality Control</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface" href="#">Logistics</a>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-bold text-sm text-on-surface mb-space-xs">Contact</span>
+<span class="font-body-sm text-on-surface-variant">Ambattur, Chennai - 600 098</span>
+<span class="font-body-sm text-on-surface-variant">wearsolutiontech@gmail.com</span>
+<span class="font-body-sm text-on-surface-variant">+91 93629 52288</span>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-gutter pt-space-md border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-body-sm">
+<span>© 2024 Wear Solution Technologies. All rights reserved.</span>
+<div class="flex gap-space-md mt-space-sm sm:mt-0">
+<a class="hover:text-on-surface" href="#">Privacy Policy</a>
+<a class="hover:text-on-surface" href="#">Terms of Service</a>
+</div>
+</div>
+</footer></body></html>
